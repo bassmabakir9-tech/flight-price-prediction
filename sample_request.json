@@ -1,0 +1,9 @@
+{
+  "flight": 1500,
+  "duration": 2.0,
+  "days_left": 10,
+  "airline_Air_India": 1,
+  "source_city_Delhi": 1,
+  "destination_city_Mumbai": 1,
+  "class_Economy": 1
+}
